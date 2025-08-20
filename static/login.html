@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hyrje • Qenani Chat</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body style="display:flex;align-items:center;justify-content:center;height:100vh">
+  <div class="card">
+    <h1>Hyr / Regjistrohu</h1>
+    <div class="field">
+      <label for="username">Përdoruesi</label>
+      <input id="username" autocomplete="username"/>
+    </div>
+    <div class="field">
+      <label for="display_name">Emri i shfaqur</label>
+      <input id="display_name" placeholder="opsional"/>
+    </div>
+    <div class="field">
+      <label for="password">Fjalëkalimi</label>
+      <input id="password" type="password" autocomplete="current-password"/>
+    </div>
+    <div class="row">
+      <button id="btnLogin" class="primary">Hyr</button>
+      <button id="btnRegister" class="secondary">Regjistrohu</button>
+    </div>
+    <div id="loginMsg" class="pill" style="margin-top:10px"></div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

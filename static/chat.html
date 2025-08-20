@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Qenani Chat</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="brand">
+    <div class="title-badge">
+      <div class="title">Qenani Chat</div>
+      <div id="globalBadge" class="badge" style="display:none">0</div>
+    </div>
+    <div class="right">
+      <div id="meBox" class="pill">-</div>
+      <div class="adminbar" id="adminBar" style="display:none">
+        <button id="btnAdminPanel" class="secondary">Admin Panel</button>
+      </div>
+      <button id="logoutBtn" class="secondary">Dil</button>
+    </div>
+  </div>
+  <div class="page">
+    <div class="sidebar">
+      <div class="search">
+        <input id="searchUser" placeholder="Kërko përdorues..." />
+      </div>
+      <div class="toolbar">
+        <button class="secondary" id="btnGlobal">Global</button>
+        <button class="secondary" id="btnRefresh">Refresh</button>
+      </div>
+      <div id="userList"></div>
+    </div>
+    <div class="chat">
+      <div class="toolbar" style="justify-content:space-between">
+        <div id="threadName" class="pill">Global</div>
+        <div>
+          <span id="threadBadge" class="badge" style="display:none">0</span>
+        </div>
+      </div>
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <input id="msgInput" placeholder="Shkruaj mesazhin..."/>
+        <button id="sendBtn" class="primary">Dërgo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin modal -->
+  <div id="adminModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); align-items:center; justify-content:center">
+    <div class="card" style="max-width:720px; width:90%">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <h2>Admin Panel</h2>
+        <button id="closeAdmin" class="secondary">Mbyll</button>
+      </div>
+      <div class="row">
+        <input id="newUser" placeholder="username i ri" style="flex:1"/>
+        <input id="newPass" placeholder="password i ri" style="flex:1"/>
+        <button id="createUser" class="primary">Krijo</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <input id="blockUserName" placeholder="username për bllokim" style="flex:1"/>
+        <button id="blockUser" class="danger">Blloko</button>
+        <button id="unblockUser" class="secondary">Zhblloko</button>
+      </div>
+      <div style="margin-top:12px">
+        <h3>Përmbledhje</h3>
+        <pre id="adminOverview" style="white-space:pre-wrap;background:#0f151b;padding:10px;border-radius:10px;border:1px solid #22303c;max-height:260px;overflow:auto"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
